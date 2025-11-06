@@ -16,10 +16,10 @@
       <div class="flex-grow flex flex-col justify-center items-center relative z-20" id="main-content">
         <p class="text-sm text-[#0A4A3B] mb-2 uppercase tracking-wide animate-fade-in-up delay-100">The Wedding of</p>
         
-        <h1 class="font-serif text-5xl text-[#B48F4C] mb-3 tracking-wide animate-fade-in-up delay-300">Nurindah</h1>
+        <h1 class="font-serif text-5xl text-[#B48F4C] mb-3 tracking-wide animate-fade-in-up delay-300">Tari</h1>
         <span class="font-serif text-4xl text-[#B48F4C] mb-3 animate-fade-in-up delay-500">&</span>
-        <h1 class="font-serif text-5xl text-[#B48F4C] mb-6 tracking-wide animate-fade-in-up delay-700">Indrawan</h1>
-                
+        <h1 class="font-serif text-5xl text-[#B48F4C] mb-6 tracking-wide animate-fade-in-up delay-700">Awan</h1>
+                 
         <p class="text-sm text-[#0A4A3B] mb-1 animate-fade-in-up delay-900">Kepada Yth. Bapak/Ibu/Saudara/i</p>
         <p class="text-xl text-[#0A4A3B] font-medium mb-2 max-w-[80%] animate-fade-in-up delay-900">
           {{ guestName }}
@@ -46,76 +46,182 @@
 
     <div v-if="showMainPage" class="max-w-md mx-auto w-full min-h-screen bg-[#FDFDFD] text-[#0A4A3B] shadow-xl relative animate-fade-in" id="main-invitation-container">
       
-      <header class="relative text-center py-10 overflow-hidden">
-        <img src="https://production.s3.nevaobjects.id/bbe/assets/0ad69b43-dc61-4b88-b413-bee911b0e540.png" 
-             alt="Top Ornament" 
-             class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full object-cover opacity-20 z-0 scale-150">
-        <div class="relative z-10 px-6">
-          <p class="font-sans text-sm uppercase tracking-wide">The Wedding of</p>
-          <h1 class="font-serif text-5xl text-[#0A4A3B] my-3">Nurindah Amalia</h1>
-          <span class="font-serif text-4xl text-[#0A4A3B]">&</span>
-          <h1 class="font-serif text-5xl text-[#0A4A3B] my-3">Indrawan Hariadi</h1>
-          <p class="font-sans text-lg mt-4">Sabtu, 14 Februari 2026</p>
-          <p class="font-sans text-xs italic leading-relaxed mt-6">
-            Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami.
-          </p>
-        </div>
-      </header>
       
+      <img src="https://production.s3.nevaobjects.id/bbe/assets/0ad69b43-dc61-4b88-b413-bee911b0e540.png" 
+           alt="Wedding Floral Top Right" 
+           class="h-[300px] object-cover opacity-50 absolute top-0 right-0 z-0 rotate-90" 
+           id="top-right-ornament">
+
+      <header class="text-center py-10 px-6">
+
+            <div class="flex justify-center gap-4 sm:gap-6 text-[#0A4A3B] mb-8">
+              <div class="text-center">
+                <div class="font-sans text-4xl font-medium">{{ days }}</div>
+                <div class="font-sans text-xs uppercase tracking-widest">Days</div>
+              </div>
+              <div class="text-center">
+                <div class="font-sans text-4xl font-medium">{{ hours }}</div>
+                <div class="font-sans text-xs uppercase tracking-widest">Jam</div>
+              </div>
+              <div class="text-center">
+                <div class="font-sans text-4xl font-medium">{{ minutes }}</div>
+                <div class="font-sans text-xs uppercase tracking-widest">Menit</div>
+              </div>
+              <div class="text-center">
+                <div class="font-sans text-4xl font-medium">{{ seconds }}</div>
+                <div class="font-sans text-xs uppercase tracking-widest">Detik</div>
+              </div>
+            </div>
+
+            <div class="">
+              <h1 class="font-serif text-5xl text-[#0A4A3B] my-2">Tari</h1>
+              <span class="font-serif text-4xl text-[#0A4A3B]">&</span>
+              <h1 class="font-serif text-5xl text-[#0A4A3B] my-2">Awan</h1>
+            </div>
+
+            <div class="relative max-w-xs mx-auto h-[420px] mb-8">
+                
+                <div class="absolute top-10 left-0 w-60 h-[300px] rounded-t-[120px] overflow-hidden z-20 shadow-lg">
+                    <img src="https://ulemanti.id/wp-content/uploads/2025/08/foto-slide-ke2-1.jpg" 
+                         alt="Tari & Awan" 
+                         class="w-full h-full object-cover">
+                </div>
+
+                <div class="absolute bottom-0 right-0 w-36 h-[150px] rounded-t-[70px] overflow-hidden z-30 shadow-lg border-4 border-[#FDFDFD]">
+                     <img src="https://ulemanti.id/wp-content/uploads/2025/08/foto-slide-ke2-2.jpg" 
+                          alt="Wedding Bouquet" 
+                          class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="mt-10 text-[#0A4A3B]">
+              <p class="font-serif text-3xl mb-3" dir="rtl">
+                وَخَلَقْنَاكُمْ أَزْوَاجًا
+              </p>
+              <p class="font-sans text-sm italic">
+                "and we created you in pairs"
+              </p>
+              <p class="font-sans text-sm mt-1">
+                (Quran 78:8)
+              </p>
+            </div>
+      </header>
+      <section class="mb-10 px-6 text-center">
+          
+
+            <img src="https://ulemanti.id/wp-content/uploads/2025/08/SLIDE-KE-3.jpg" 
+                 alt="White Roses" 
+                 class="w-full h-auto object-cover rounded-lg shadow-md mb-8">
+
+            <p class="font-serif text-3xl mb-4 text-[#0A4A3B]" dir="rtl">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+            </p>
+
+            <p class="font-sans text-sm leading-relaxed text-[#0A4A3B]">
+              Maha suci Allah yang telah menciptakan mahluk-Nya berpasang-pasangan dan sungguh besar rahmat dan karunia yang diberikan Allah kepada kita semua. Kami mengundang bapak/ibu/saudara/i sekaligus mengharapkan doa restu dari bapak/ibu/saudara/i dalam acara pernikahan:
+            </p>
+        </section>
       <div class="relative z-10">
         
-        <section class="mb-10 px-6">
-          <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-6">Kedua Mempelai</h2>
-          <div class="grid grid-cols-2 gap-4 text-center text-xs">
-            <div>
-              <h3 class="font-serif text-xl text-[#0A4A3B]">Nurindah Amalia</h3>
-              <p class="mt-2 text-[10px]">Putri Kedua dari:</p>
-              <p class="font-semibold">Bapak H. Rahmat Hidayat</p>
-              <p class="font-semibold">& Ibu Hj. Nuning Indahsari</p>
-            </div>
-            <div>
-              <h3 class="font-serif text-xl text-[#0A4A3B]">Indrawan Hariadi</h3>
-              <p class="mt-2 text-[10px]">Putra Pertama dari:</p>
-              <p class="font-semibold">Bapak Prof. Dr. Wardhana S.E., M.Si.</p>
-              <p class="font-semibold">& Ibu Dr. Elina Wijayanti</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="mb-10 px-6">
-          <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-6">Detail Acara</h2>
-          <div class="grid grid-cols-2 gap-4 text-center text-xs">
-            <div class="bg-white/50 border border-[#B48F4C]/30 p-4 rounded-lg">
-              <svg class="w-8 h-8 mx-auto text-[#B48F4C]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-              <h3 class="font-serif text-lg text-[#0A4A3B] mt-2">Akad Nikah</h3>
-              <p class="mt-2">Pukul: 09.00 - 10.00 WIB</p>
-              <p class="font-semibold">Masjid Agung Sunda Kelapa, Jakarta</p>
-            </div>
-            <div class="bg-white/50 border border-[#B48F4C]/30 p-4 rounded-lg">
-              <svg class="w-8 h-8 mx-auto text-[#B48F4C]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-              <h3 class="font-serif text-lg text-[#0A4A3B] mt-2">Resepsi</h3>
-              <p class="mt-2">18.30 - 20.30 WIB</p>
-              <p class="font-semibold">Grand Ballroom, Hotel Mulia, Jakarta</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="mb-10 text-center px-6">
-          <h2 class="font-serif text-2xl text-[#B48F4C] mb-6">Location Map</h2>
+        <section class="mb-10 px-6 relative overflow-hidden">
           
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1105.2279767362697!2d116.46194721967014!3d-8.683543943010479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dcc4d019fc3f4ed%3A0x66e98be8246a1547!2sCAMAT%20SAKRA!5e1!3m2!1sen!2sid!4v1761983590477!5m2!1sen!2sid" 
-                  class="w-full h-48 rounded-lg mb-4" 
-                  style="border:0;" 
-                  allowfullscreen="" 
-                  loading="lazy" 
-                  referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
+          <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-10 relative z-10">Kedua Mempelai</h2>
+          
+          <div class="space-y-12 relative z-10">
+            
+            <div class="flex items-center justify-center gap-4">
+              <div class="w-1/2 text-left space-y-1 text-xs font-sans text-[#0A4A3B] leading-relaxed">
+                <h3 class="font-serif text-4xl text-[#0A4A3B] mb-2">Tari</h3>
+                <p class="font-semibold">Baiq Maylinda Gemantari</p>
+                <hr class="border-t border-[#0A4A3B]/30 my-2 w-2/3">
+                <p>Putri Ke-2 dari 2 bersaudara</p>
+                <p class="font-semibold">Bpk. Lalu Wirama &</p>
+                <p class="font-semibold">Ibu Bq Ida Alpianti</p>
+                <p class="text-xs mt-2 text-[#0A4A3B]/80">Pringgabaya, Lombok Timur</p>
+              </div>
+              <div class="w-1/2 flex justify-center">
+                <div class="w-36 h-52 rounded-[50%] overflow-hidden shadow-lg">
+                  <img src="https://ulemanti.id/wp-content/uploads/2025/08/bride-10.jpg" alt="Tari" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
 
-          <a href="https://maps.google.com" target="_blank" class="inline-block bg-[#B48F4C] text-white font-sans font-semibold py-3 px-8 rounded-full shadow-md transition-transform hover:scale-105">
-            Buka Google Maps
-          </a>
+            <img src="https://production.s3.nevaobjects.id/bbe/assets/0ad69b43-dc61-4b88-b413-bee911b0e540.png" 
+                 alt="Ornament Separator" 
+                 class="w-48 h-auto object-contain opacity-60 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rotate-180 z-0">
+
+            <div class="flex items-center justify-center gap-4">
+              <div class="w-1/2 flex justify-center">
+                <div class="w-36 h-52 rounded-[50%] overflow-hidden shadow-lg">
+                  <img src="https://ulemanti.id/wp-content/uploads/2025/08/groom-9.jpg" alt="Awan" class="w-full h-full object-cover">
+                </div>
+              </div>
+              <div class="w-1/2 text-right space-y-1 text-xs font-sans text-[#0A4A3B] leading-relaxed">
+                <h3 class="font-serif text-4xl text-[#0A4A3B] mb-2">Awan</h3>
+                <p class="font-semibold">Puspawan Hariadi</p>
+                <hr class="border-t border-[#0A4A3B]/30 my-2 w-full ml-auto">
+                <p>Putra Ke-3 dari 3 bersaudara</p>
+                <p class="font-semibold">Bpk. Hasparyadi &</p>
+                <p class="font-semibold">Ibu Heri Kurniati</p>
+                <p class="text-xs mt-2 text-[#0A4A3B]/80">Sakra, Lombok Timur</p>
+              </div>
+            </div>
+
+          </div>
         </section>
+        <section class="mb-10 px-6 text-center">
+          <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-10">Save The Date</h2>
 
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-1/2">
+              <div class="w-full h-48 rounded-tr-[100px] rounded-br-[100px] overflow-hidden shadow-lg">
+                 <img src="https://ulemanti.id/wp-content/uploads/2025/08/akad.jpg" alt="Akad Nikah" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <div class="w-1/2 text-left pl-4 font-sans">
+              <h3 class="font-serif text-4xl text-[#B48F4C] mb-3">Akad</h3>
+              <div class="flex items-center text-center gap-3 text-sm text-[#0A4A3B]">
+                <span class="text-xs">Minggu</span>
+                <span class="border-l border-r border-[#0A4A3B]/30 px-3 font-semibold text-base leading-tight">23<br>Nov</span>
+                <span class="text-xs">2025</span>
+              </div>
+              <p class="text-xs mt-2 text-[#0A4A3B]/80">08.00 - 09.00 WITA</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 mb-12">
+            <div class="w-1/2 text-right pr-4 font-sans">
+              <h3 class="font-serif text-4xl text-[#B48F4C] mb-3">Resepsi</h3>
+              <div class="flex items-center justify-end text-center gap-3 text-sm text-[#0A4A3B]">
+                <span class="text-xs">Minggu</span>
+                <span class="border-l border-r border-[#0A4A3B]/30 px-3 font-semibold text-base leading-tight">23<br>Nov</span>
+                <span class="text-xs">2025</span>
+              </div>
+              <p class="text-xs mt-2 text-[#0A4A3B]/80">10.00 - 12.00 WITA</p>
+            </div>
+            <div class="w-1/2">
+              <div class="w-full h-48 rounded-tl-[100px] rounded-bl-[100px] overflow-hidden shadow-lg">
+                 <img src="https://ulemanti.id/wp-content/uploads/2025/08/resepsi.jpg" alt="Resepsi" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+
+          <div class="mb-8">
+            <h4 class="font-sans font-semibold text-sm mb-2 text-[#0A4A3B]">Kediaman Mempelai Wanita</h4>
+            <p class="font-sans text-xs leading-relaxed max-w-xs mx-auto text-[#0A4A3B]/80">
+              Pringgabaya, Lombok Timur
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-3 max-w-xs mx-auto">
+            <a href="https://maps.app.goo.gl/4Qv4YF8tLMjkJ4ss9" target="_blank" class="inline-block bg-white text-[#B48F4C] border border-[#B48F4C] font-sans font-semibold py-3 px-8 rounded-full shadow-md transition-transform hover:scale-105">
+              Buka Google Maps
+            </a>
+             <button type="button" class="inline-block bg-[#B48F4C] text-white font-sans font-semibold py-3 px-8 rounded-full shadow-md transition-transform hover:scale-105">
+               Save The Date
+             </button>
+          </div>
+        </section>
         <section class="mb-10 px-6">
           <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-6">Buku Tamu & RSVP</h2>
           <form @submit.prevent="submitGuestbook" class="space-y-4 font-sans text-sm">
@@ -191,7 +297,7 @@
           </form>
         </section>
 
-        <section class="mb-10 px-6">
+        <section class="mb-10 px-6 hidden">
           <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-6">Amplop Digital</h2>
           <div class="space-y-3 text-sm">
             <div class="flex items-center gap-4 p-4 bg-white/50 rounded-lg border border-gray-200">
@@ -216,7 +322,7 @@
             Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Anda berkenan hadir untuk memberikan doa restu.
           </p>
           <p class="text-sm font-semibold">Terima Kasih,</p>
-          <h3 class="font-serif text-4xl text-[#B48F4C] mt-2">Nurindah & Indrawan</h3>
+          <h3 class="font-serif text-4xl text-[#B48F4C] mt-2">Tari & Awan</h3> 
         </footer>
 
       </div>
@@ -226,12 +332,13 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+// === Impor onMounted & onUnmounted untuk countdown ===
+import { computed, ref, onMounted, onUnmounted } from 'vue'
 const route = useRoute()
 
 // === SET PAGE HEAD (TITLE & FAVICON) ===
 useHead({
-  title: 'The Wedding of Nurindah & Indrawan', // <-- ADDED THIS LINE
+  title: 'The Wedding of Tari & Awan', 
   link: [
     { 
       rel: 'icon', 
@@ -241,6 +348,54 @@ useHead({
   ]
 })
 // ======================================
+
+// === LOGIKA COUNTDOWN ===
+const days = ref('00')
+const hours = ref('00')
+const minutes = ref('00')
+const seconds = ref('00')
+let timerInterval: any = null // Untuk menyimpan ID interval
+
+const calculateCountdown = () => {
+  // Target: 23 November 2025 @ 08:00 WITA (UTC+8)
+  const targetDate = new Date('2025-11-23T08:00:00+08:00').getTime()
+  const now = new Date().getTime()
+  const distance = targetDate - now
+
+  if (distance < 0) {
+    // Jika waktu sudah lewat
+    days.value = '00'
+    hours.value = '00'
+    minutes.value = '00'
+    seconds.value = '00'
+    if (timerInterval) clearInterval(timerInterval) // Hentikan interval
+    return
+  }
+
+  // Kalkulasi waktu
+  const d = Math.floor(distance / (1000 * 60 * 60 * 24))
+  const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))
+  const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))
+  const s = Math.floor((distance % (1000 * 60)) / 1000)
+
+  // Update refs dengan format "00"
+  days.value = d.toString().padStart(2, '0')
+  hours.value = h.toString().padStart(2, '0')
+  minutes.value = m.toString().padStart(2, '0')
+  seconds.value = s.toString().padStart(2, '0')
+}
+
+// Menjalankan countdown saat komponen di-mount
+onMounted(() => {
+  calculateCountdown() // Jalankan sekali saat load
+  timerInterval = setInterval(calculateCountdown, 1000) // Ulangi setiap detik
+})
+
+// Membersihkan interval saat komponen di-unmount
+onUnmounted(() => {
+  if (timerInterval) clearInterval(timerInterval)
+})
+// =========================
 
 // === STATE HALAMAN ===
 const showMainPage = ref(false)
@@ -297,6 +452,7 @@ const submitGuestbook = async () => {
 </script>
 
 <style lang="css">
+/* Import font asli (tanpa Oswald) */
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;500&display=swap');
 
 .font-serif {
@@ -305,6 +461,8 @@ const submitGuestbook = async () => {
 .font-sans {
   font-family: 'Montserrat', sans-serif;
 }
+/* .font-display (Oswald) dihapus */
+
 
 html, body, #__nuxt {
   height: 100%;
