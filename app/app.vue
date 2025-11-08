@@ -134,7 +134,7 @@
                 <h3 class="font-serif text-4xl text-[#0A4A3B] mb-2">Tari</h3>
                 <p class="font-semibold">Baiq Maylinda Gemantari</p>
                 <hr class="border-t border-[#0A4A3B]/30 my-2 w-2/3">
-                <p>Putri Ke-2 dari 2 bersaudara</p>
+                <p>Putri Ke-2 dari 3 bersaudara</p>
                 <p class="font-semibold">Bpk. Lalu Wirama &</p>
                 <p class="font-semibold">Ibu Bq Ida Alpianti</p>
                 <p class="text-xs mt-2 text-[#0A4A3B]/80">Pringgabaya, Lombok Timur</p>
@@ -160,7 +160,7 @@
                 <h3 class="font-serif text-4xl text-[#0A4A3B] mb-2">Awan</h3>
                 <p class="font-semibold">Puspawan Hariadi</p>
                 <hr class="border-t border-[#0A4A3B]/30 my-2 w-full ml-auto">
-                <p>Putra Ke-3 dari 3 bersaudara</p>
+                <p>Putra Ke-3 dari 4 bersaudara</p>
                 <p class="font-semibold">Bpk. Hasparyadi &</p>
                 <p class="font-semibold">Ibu Heri Kurniati</p>
                 <p class="text-xs mt-2 text-[#0A4A3B]/80">Sakra, Lombok Timur</p>
@@ -197,7 +197,7 @@
                 <span class="border-l border-r border-[#0A4A3B]/30 px-3 font-semibold text-base leading-tight">23<br>Nov</span>
                 <span class="text-xs">2025</span>
               </div>
-              <p class="text-xs mt-2 text-[#0A4A3B]/80">10.00 - 12.00 WITA</p>
+              <p class="text-xs mt-2 text-[#0A4A3B]/80">11.00 - 13.00 WITA</p>
             </div>
             <div class="w-1/2">
               <div class="w-full h-48 rounded-tl-[100px] rounded-bl-[100px] overflow-hidden shadow-lg">
@@ -343,7 +343,7 @@ useHead({
     { 
       rel: 'icon', 
       type: 'image/png', 
-      href: 'https://production.s3.nevaobjects.id/bbe/assets/43b33c56-ab37-486c-9428-8b4767bfb7ae.png' 
+      href: 'https://production.s3.nevaobjects.id/wedding/d99920a1-8a9f-4a79-97a7-f52197bd55c0.png' 
     }
   ]
 })
