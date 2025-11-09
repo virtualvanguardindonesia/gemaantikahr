@@ -303,15 +303,15 @@
             <div class="flex items-center gap-4 p-4 bg-white/50 rounded-lg border border-gray-200">
               <div class="w-16 h-8 bg-white flex items-center justify-center font-bold rounded">Mandiri</div>
               <div>
-                <p class="font-semibold">No Rek: 1610011178808</p>
-                <p class="text-xs">(a/n Baiq Maylinda Gemantari)</p>
+                <p class="font-semibold">1610011178808</p>
+                <p class="text-xs">Baiq Maylinda Gemantari</p>
               </div>
             </div>
             <div class="flex items-center gap-4 p-4 bg-white/50 rounded-lg border border-gray-200">
               <div class="w-16 h-8 bg-white flex items-center justify-center font-bold rounded">BRI</div>
               <div>
-                <p class="font-semibold">No: 015701048596509</p>
-                <p class="text-xs">(a/n Baiq Maylinda Gemantari)</p>
+                <p class="font-semibold">015701048596509</p>
+                <p class="text-xs">Baiq Maylinda Gemantari</p>
               </div>
             </div>
           </div>
