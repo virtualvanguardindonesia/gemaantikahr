@@ -16,9 +16,9 @@
       <div class="flex-grow flex flex-col justify-center items-center relative z-20" id="main-content">
         <p class="text-sm text-[#0A4A3B] mb-2 uppercase tracking-wide animate-fade-in-up delay-100">The Wedding of</p>
         
-        <h1 class="font-serif text-5xl text-[#B48F4C] mb-3 tracking-wide animate-fade-in-up delay-300">Tari</h1>
+        <h1 class="font-serif text-5xl text-[#B48F4C] mb-3 tracking-wide animate-fade-in-up delay-300">Puspawan</h1>
         <span class="font-serif text-4xl text-[#B48F4C] mb-3 animate-fade-in-up delay-500">&</span>
-        <h1 class="font-serif text-5xl text-[#B48F4C] mb-6 tracking-wide animate-fade-in-up delay-700">Awan</h1>
+        <h1 class="font-serif text-5xl text-[#B48F4C] mb-6 tracking-wide animate-fade-in-up delay-700">Gemantari</h1>
                  
         <p class="text-sm text-[#0A4A3B] mb-1 animate-fade-in-up delay-900">Kepada Yth. Bapak/Ibu/Saudara/i</p>
         <p class="text-xl text-[#0A4A3B] font-medium mb-2 max-w-[80%] animate-fade-in-up delay-900">
@@ -74,9 +74,9 @@
             </div>
 
             <div class="">
-              <h1 class="font-serif text-5xl text-[#0A4A3B] my-2">Tari</h1>
+              <h1 class="font-serif text-5xl text-[#0A4A3B] my-2">Puspawan</h1>
               <span class="font-serif text-4xl text-[#0A4A3B]">&</span>
-              <h1 class="font-serif text-5xl text-[#0A4A3B] my-2">Awan</h1>
+              <h1 class="font-serif text-5xl text-[#0A4A3B] my-2">Gemantari</h1>
             </div>
 
             <div class="relative max-w-xs mx-auto h-[420px] mb-8">
@@ -338,7 +338,7 @@ const route = useRoute()
 
 // === SET PAGE HEAD (TITLE & FAVICON) ===
 useHead({
-  title: 'The Wedding of Tari & Awan', 
+  title: 'The Wedding of Puspawan & Gemantari', 
   link: [
     { 
       rel: 'icon', 
