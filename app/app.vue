@@ -141,7 +141,7 @@
               </div>
               <div class="w-1/2 flex justify-center">
                 <div class="w-36 h-52 rounded-[50%] overflow-hidden shadow-lg">
-                  <img src="https://ulemanti.id/wp-content/uploads/2025/08/bride-10.jpg" alt="Tari" class="w-full h-full object-cover">
+                  <img src="https://devel.s3.nevaobjects.id/wedding/abce20dd-46ee-4eb2-bd16-92000e26fcbe.jpeg" alt="Tari" class="w-full h-full object-cover">
                 </div>
               </div>
             </div>
@@ -153,7 +153,7 @@
             <div class="flex items-center justify-center gap-4">
               <div class="w-1/2 flex justify-center">
                 <div class="w-36 h-52 rounded-[50%] overflow-hidden shadow-lg">
-                  <img src="https://ulemanti.id/wp-content/uploads/2025/08/groom-9.jpg" alt="Awan" class="w-full h-full object-cover">
+                  <img src="https://devel.s3.nevaobjects.id/wedding/ec93787b-1857-469a-b7d9-23804e43ddc2.jpeg" alt="Awan" class="w-full h-full object-cover">
                 </div>
               </div>
               <div class="w-1/2 text-right space-y-1 text-xs font-sans text-[#0A4A3B] leading-relaxed">
