@@ -109,9 +109,9 @@
       <section class="mb-10 px-6 text-center">
           
 
-            <img src="https://ulemanti.id/wp-content/uploads/2025/08/SLIDE-KE-3.jpg" 
+            <img src="https://production.s3.nevaobjects.id/wedding/84e0d3ee-30da-488c-bad2-e3515900966d.JPG" 
                  alt="White Roses" 
-                 class="w-full h-auto object-cover rounded-lg shadow-md mb-8">
+                 class="w-full h-64 object-cover rounded-lg shadow-md mb-8">
 
             <p class="font-serif text-3xl mb-4 text-[#0A4A3B]" dir="rtl">
                 بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
@@ -175,7 +175,7 @@
           <div class="flex items-center gap-4 mb-8">
             <div class="w-1/2">
               <div class="w-full h-48 rounded-tr-[100px] rounded-br-[100px] overflow-hidden shadow-lg">
-                 <img src="https://ulemanti.id/wp-content/uploads/2025/08/akad.jpg" alt="Akad Nikah" class="w-full h-full object-cover">
+                 <img src="https://production.s3.nevaobjects.id/wedding/77f22932-3b04-43a0-a45a-cd6a30cd77cd.JPG" alt="Akad Nikah" class="w-full h-full object-cover">
               </div>
             </div>
             <div class="w-1/2 text-left pl-4 font-sans">
@@ -201,15 +201,15 @@
             </div>
             <div class="w-1/2">
               <div class="w-full h-48 rounded-tl-[100px] rounded-bl-[100px] overflow-hidden shadow-lg">
-                 <img src="https://ulemanti.id/wp-content/uploads/2025/08/resepsi.jpg" alt="Resepsi" class="w-full h-full object-cover">
+                 <img src="https://production.s3.nevaobjects.id/wedding/30927d4d-c4a8-49b5-9029-886f52c087dd.JPG" alt="Resepsi" class="w-full h-full object-cover">
               </div>
             </div>
           </div>
 
           <div class="mb-8">
-            <h4 class="font-sans font-semibold text-sm mb-2 text-[#0A4A3B]">Kediaman Mempelai Wanita</h4>
+            <h4 class="font-sans font-semibold text-sm mb-2 text-[#0A4A3B]">Bertempat di Kantor Camat Sakra</h4>
             <p class="font-sans text-xs leading-relaxed max-w-xs mx-auto text-[#0A4A3B]/80">
-              Pringgabaya, Lombok Timur
+              Kabupaten Lombok timur
             </p>
           </div>
 
@@ -385,15 +385,45 @@ const calculateCountdown = () => {
   seconds.value = s.toString().padStart(2, '0')
 }
 
+// === BARU: FUNGSI UNTUK PAGE VISIBILITY ===
+const handleVisibilityChange = () => {
+  // Jika objek audio belum dibuat, jangan lakukan apa-apa
+  if (!audioPlayer.value) {
+    return
+  }
+
+  // Jika tab disembunyikan, pause musik
+  if (document.visibilityState === 'hidden') {
+    audioPlayer.value.pause()
+  } 
+  // Jika tab terlihat kembali DAN halaman utama sudah terbuka
+  else if (document.visibilityState === 'visible' && showMainPage.value) {
+    audioPlayer.value.play()
+  }
+}
+// ======================================
+
 // Menjalankan countdown saat komponen di-mount
 onMounted(() => {
   calculateCountdown() // Jalankan sekali saat load
   timerInterval = setInterval(calculateCountdown, 1000) // Ulangi setiap detik
+
+  // --- BARU: Tambahkan event listener untuk visibility ---
+  document.addEventListener('visibilitychange', handleVisibilityChange)
 })
 
 // Membersihkan interval saat komponen di-unmount
 onUnmounted(() => {
   if (timerInterval) clearInterval(timerInterval)
+
+  // --- BARU: Hapus event listener & hentikan audio ---
+  document.removeEventListener('visibilitychange', handleVisibilityChange)
+  
+  // Hentikan juga musik dan bersihkan saat komponen hancur
+  if (audioPlayer.value) {
+    audioPlayer.value.pause()
+    audioPlayer.value = null
+  }
 })
 // =========================
 
@@ -401,6 +431,10 @@ onUnmounted(() => {
 const showMainPage = ref(false)
 const isLoading = ref(false)
 const isSubmitted = ref(false)
+
+// === STATE UNTUK AUDIO PLAYER ===
+const audioPlayer = ref<HTMLAudioElement | null>(null)
+const audioUrl = 'https://production.s3.nevaobjects.id/wedding/57284713-d276-4acb-847d-e397fe6945bb.mp3'
 
 // === STATE DATA ===
 const guestName = computed(() => {
@@ -420,6 +454,20 @@ const openInvitation = () => {
   // Mengisi nama tamu ke form RSVP saat undangan dibuka
   guestbook.value.name = guestName.value
   showMainPage.value = true
+
+  // --- Logika Audio ---
+  try {
+    if (!audioPlayer.value) {
+      // Buat instance audio HANYA SEKALI saat pertama kali diklik
+      audioPlayer.value = new Audio(audioUrl)
+      audioPlayer.value.loop = true // Agar musik berulang
+    }
+    
+    // Putar musik
+    audioPlayer.value.play()
+  } catch (e) {
+    console.error("Gagal memutar audio:", e)
+  }
 };
 
 // Fungsi submit yang disimulasikan
