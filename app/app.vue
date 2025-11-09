@@ -82,13 +82,13 @@
             <div class="relative max-w-xs mx-auto h-[420px] mb-8">
                 
                 <div class="absolute top-10 left-0 w-60 h-[300px] rounded-t-[120px] overflow-hidden z-20 shadow-lg">
-                    <img src="https://ulemanti.id/wp-content/uploads/2025/08/foto-slide-ke2-1.jpg" 
+                    <img src="https://devel.s3.nevaobjects.id/wedding/67f8513a-13df-44f3-8748-90aad5862d8e.JPG" 
                          alt="Tari & Awan" 
                          class="w-full h-full object-cover">
                 </div>
 
                 <div class="absolute bottom-0 right-0 w-36 h-[150px] rounded-t-[70px] overflow-hidden z-30 shadow-lg border-4 border-[#FDFDFD]">
-                     <img src="https://ulemanti.id/wp-content/uploads/2025/08/foto-slide-ke2-2.jpg" 
+                     <img src="https://devel.s3.nevaobjects.id/wedding/35abfcbb-1fa7-4074-97ce-0e46035c534b.JPG" 
                           alt="Wedding Bouquet" 
                           class="w-full h-full object-cover">
                 </div>
@@ -297,21 +297,21 @@
           </form>
         </section>
 
-        <section class="mb-10 px-6 hidden">
+        <section class="mb-10 px-6">
           <h2 class="font-serif text-2xl text-center text-[#B48F4C] mb-6">Amplop Digital</h2>
           <div class="space-y-3 text-sm">
             <div class="flex items-center gap-4 p-4 bg-white/50 rounded-lg border border-gray-200">
-              <div class="w-16 h-8 bg-white flex items-center justify-center font-bold rounded">BCA</div>
+              <div class="w-16 h-8 bg-white flex items-center justify-center font-bold rounded">Mandiri</div>
               <div>
-                <p class="font-semibold">No Rek: 123-456-7890</p>
-                <p class="text-xs">(a/n Indrawan Hariadi)</p>
+                <p class="font-semibold">No Rek: 1610011178808</p>
+                <p class="text-xs">(a/n Baiq Maylinda Gemantari)</p>
               </div>
             </div>
             <div class="flex items-center gap-4 p-4 bg-white/50 rounded-lg border border-gray-200">
-              <div class="w-16 h-8 bg-white flex items-center justify-center font-bold rounded">GoPay</div>
+              <div class="w-16 h-8 bg-white flex items-center justify-center font-bold rounded">BRI</div>
               <div>
-                <p class="font-semibold">No: 0812-3456-7890</p>
-                <p class="text-xs">(a/n Nurindah Amalia)</p>
+                <p class="font-semibold">No: 015701048596509</p>
+                <p class="text-xs">(a/n Baiq Maylinda Gemantari)</p>
               </div>
             </div>
           </div>
