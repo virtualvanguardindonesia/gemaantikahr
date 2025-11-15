@@ -34,7 +34,7 @@
             <div class="flex justify-center gap-4 sm:gap-6 text-[#0A4A3B] mb-8">
               <div class="text-center">
                 <div class="font-sans text-4xl font-medium">{{ days }}</div>
-                <div class="font-sans text-xs uppercase tracking-widest">Days</div>
+                <div class="font-sans text-xs uppercase tracking-widest">Hari</div>
               </div>
               <div class="text-center">
                 <div class="font-sans text-4xl font-medium">{{ hours }}</div>
@@ -52,7 +52,7 @@
 
             <div class="flex flex-col gap-4 items-center">
                 <h1 class="font-serif text-3xl text-[#0A4A3B] my-2">Puspawan & Gemantari</h1>
-                <img src="https://production.s3.nevaobjects.id/wedding/84e0d3ee-30da-488c-bad2-e3515900966d.JPG" 
+                <img src="https://production.s3.nevaobjects.id/evenin/organizers/1763221275_WhatsApp%20Image%202025-11-15%20at%2022.37.55.jpeg" 
                   alt="White Roses" 
                   class="w-full h-64 object-cover rounded-lg shadow-md mb-8">
 
@@ -73,8 +73,8 @@
         <div class="relative z-10" style="background-image: url('https://production.s3.nevaobjects.id/evenin/organizers/1763185563_Copy%20of%20Abu-abu%20Biru%20Floral%20Watercolor%20Undangan%20Pernikahan%20%284%29.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
           
           <section class="mb-10 px-6 relative overflow-hidden pt-6">
-            <div class="grid grid-cols-3 gap-4">
-              <div class="flex flex-col gap-8 col-span-2">
+            <div class="grid grid-cols-5 gap-4">
+              <div class="flex flex-col gap-8 col-span-3">
                 <div class="text-left space-y-1 text-xs font-sans text-[#0A4A3B] leading-relaxed">
                   <h3 class="font-serif text-4xl text-[#0A4A3B]">Gemantari</h3>
                   <p class="font-semibold">Baiq Maylinda Gemantari</p>
@@ -101,10 +101,10 @@
                 </div>
                 
               </div>
-              <div>
+              <div class="col-span-2">
                 <img src="https://production.s3.nevaobjects.id/evenin/organizers/1763186281_Copy%20of%20Abu-abu%20Biru%20Floral%20Watercolor%20Undangan%20Pernikahan%20%286%29.png" 
                   alt="White Roses" 
-                  class="w-full h-full object-cover rounded-lg">
+                  class="h-full rounded-lg object-cover">
               </div>
             </div>            
             <div class="flex flex-col gap-2 mt-12">

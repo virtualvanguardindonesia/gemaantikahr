@@ -8,6 +8,8 @@
            class="h-[400px] object-cover opacity-80 absolute top-0 left-0 z-10 animate-fade-in" 
            id="top-left-ornament">
 
+           B48F4C
+           3f6582
       <img src="https://production.s3.nevaobjects.id/bbe/assets/43b33c56-ab37-486c-9428-8b4767bfb7ae.png" 
            alt="Bottom Center Ornament" 
            class="w-[200px] object-cover opacity-80 absolute bottom-0 left-1/2 -translate-x-1/2 z-10 animate-fade-in delay-300" 
